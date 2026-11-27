@@ -1,0 +1,6 @@
+{
+  "appId": "com.mindbridge.ai",
+  "appName": "MindBridge AI",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
