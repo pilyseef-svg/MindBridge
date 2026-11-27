@@ -1,0 +1,17 @@
+{
+  "name": "MindBridge AI",
+  "short_name": "MindBridge",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090914",
+  "theme_color": "#090914",
+  "description": "A bilingual space to learn and explore.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
