@@ -1,0 +1,16 @@
+{
+  "name": "mindbridge-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MindBridge AI Android wrapper",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html manifest.json sw.js icon.svg www/"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1",
+    "@capacitor/android": "^6.2.1"
+  }
+}
